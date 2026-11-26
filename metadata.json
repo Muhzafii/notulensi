@@ -1,0 +1,6 @@
+{
+  "name": "Notulensi Rapat UMB Palopo",
+  "description": "Aplikasi penyusunan, pengelolaan, dan ekspor HTML notulensi rapat resmi Universitas Mega Buana Palopo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
